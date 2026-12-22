@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Fan PII / data files -- keep code and docs in git, never the actual data
+Raw_Data/
+data/interim/
+data/processed/
+
+# Local-machine-only settings, not meant to be shared
+.claude/settings.local.json
+
+# Real AWS account/bucket/role values -- copy .env.example to .env and fill in
+.env
+
+# Airflow runtime -- venv and local metastore/logs, not the DAG code itself
+airflow/.venv312/
+airflow/airflow.cfg
+airflow/airflow.db
+airflow/logs/
+airflow/webserver_config.py
+airflow/standalone_admin_password.txt
